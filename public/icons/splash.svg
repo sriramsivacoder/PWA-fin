@@ -1,0 +1,9 @@
+<svg width="1170" height="2532" viewBox="0 0 1170 2532" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1170" height="2532" fill="#020617"/>
+  <rect x="417" y="1004" width="336" height="296" rx="54" fill="#0F172A"/>
+  <path d="M489 1102C489 1077.7 508.699 1058 533 1058H681V1146H533C508.699 1146 489 1126.3 489 1102Z" fill="#10B981"/>
+  <path d="M489 1202C489 1177.7 508.699 1158 533 1158H681V1246H533C508.699 1246 489 1226.3 489 1202Z" fill="#34D399"/>
+  <circle cx="679" cy="1102" r="18" fill="#ECFDF5"/>
+  <circle cx="679" cy="1202" r="18" fill="#020617"/>
+  <text x="585" y="1394" text-anchor="middle" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="54" font-weight="700">MintLedger</text>
+</svg>
